@@ -1,5 +1,10 @@
 # Telegram LLM Bot
 
+![Python](https://img.shields.io/badge/python-3.8+-blue.svg)
+![License](https://img.shields.io/badge/license-MIT-green.svg)
+![Status](https://img.shields.io/badge/status-active-success.svg)
+![OpenAI](https://img.shields.io/badge/OpenAI-GPT--5--mini%20%7C%20GPT--5.1-orange.svg)
+
 A Telegram bot powered by OpenAI GPT-5-mini for text conversations and GPT-5.1 for image analysis. Features conversation history, token usage tracking, and HTML-formatted responses.
 
 ## Features
